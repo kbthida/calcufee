@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คำนวณค่าโอนรถ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>โปรแกรมคำนวณค่าโอนรถ</h1>
+<p> <span style="color: gray;">โปรดกรอกข้อมูลเพื่อคำนวณค่าใช้จ่ายในการโอนรถโดยประมาณ</span></p>
+        <form id="transfer-form">
+            <div class="form-group">
+                <label for="vehicle-type">ประเภทรถ:</label>
+                <select id="vehicle-type" required>
+                    <option value="car">รถยนต์</option>
+                    <option value="motorcycle">รถจักรยานยนต์</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="reg-date">วันจดทะเบียนรถ:</label>
+                <input type="date" id="reg-date" required>
+            </div>
+            <div class="form-group">
+                <label for="car-brand">ยี่ห้อรถ:</label>
+                <input type="text" id="car-brand" required>
+            </div>
+            <div class="form-group">
+                <label for="car-price">ราคาซื้อขาย (บาท):</label>
+                <input type="number" id="car-price" min="0" required>
+            </div>
+            <div class="form-group">
+                <label for="engine-cc">ขนาดเครื่องยนต์ (CC):</label>
+                <input type="number" id="engine-cc" min="0" required>
+            </div>
+            <div class="form-group">
+                <label for="tax-due-date">วันสิ้นอายุภาษี:</label>
+                <input type="date" id="tax-due-date" required>
+            </div>
+            <button type="submit">คำนวณ</button>
+        </form>
+        
+        <div id="result-container" class="result-container" style="display: none;">
+            <h2>สรุปค่าใช้จ่ายโดยประมาณ</h2>
+            <p id="transfer-fee-display"></p>
+            <p id="stamp-duty-display"></p>
+            <p id="inspection-fee-display"></p>
+            <p id="annual-tax-display"></p>
+            <p id="application-fee-display"></p>
+            <h3 id="total-cost-display"></h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
